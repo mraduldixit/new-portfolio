@@ -23,15 +23,11 @@ export default function Home() {
       <Head>
         <meta charSet="utf-8" />
 
-        <title>
-          {
-            "Anshu Yadav-Frontend Developer"
-          }
-        </title>
+        <title>{"Mradul Dixit-Frontend Developer"}</title>
         <meta
           name="description"
           content={
-            "Frontend Developer with 2.8+ years of experience in building scalable React and Next.js apps. Experienced in frontend system design, including HLD, SSR/CSR strategies, Redux/Context-based state management, and lazy loading for performance."
+            "Frontend Developer with 2+ years of experience in building scalable React and Next.js apps. Experienced in frontend system design, including HLD, SSR/CSR strategies, Redux/Context-based state management, and lazy loading for performance."
           }
         />
         <link rel="canonical" href="https://portfolios-dusky.vercel.app/" />
@@ -39,12 +35,7 @@ export default function Home() {
 
         <link rel="icon" type="image/png" sizes="32x32" href="favicon.ico" />
         <link rel="icon" type="image/png" sizes="16x16" href="favicon.ico" />
-        <meta
-          property="og:title"
-          content={
-            "Anshu Yadav-Frontend Developer"
-          }
-        />
+        <meta property="og:title" content={"Mradul Dixit-Frontend Developer"} />
         <meta property="og:type" content="website" />
         <meta
           property="og:description"
@@ -66,14 +57,14 @@ export default function Home() {
       </Head>
       <div className=" px-6 py-10 rounded-xl shadow-lg mx-auto md:mt-10 mt-6 md:mb-10 mb-6">
         <h1 className="text-3xl sm:text-4xl font-bold mb-4  border-b border-gray-500 pb-2 inline-block">
-          Anshu Yadav
+          Mradul Dixit
         </h1>
         <p
           ref={aboutRef}
           className="leading-relaxed text-base sm:text-lg mt-4 section scroll-mt-64"
         >
           Frontend Developer with{" "}
-          <span className="font-semibold ">2.7+ years</span> of experience
+          <span className="font-semibold ">2+ years</span> of experience
           building scalable, high-performance React and Next.js applications.
           Proficient in creating{" "}
           <span className="font-medium text-blue-500">pixel-perfect UIs</span>,
@@ -100,7 +91,6 @@ export default function Home() {
         ref={ProjectRef}
         className="mx-auto md:mt-10 mt-6 md:mb-10 mb-6 section  scroll-mt-32"
       >
-      
         <ProjectsCard />
       </div>
       <div

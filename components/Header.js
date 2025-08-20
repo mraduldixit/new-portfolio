@@ -3,7 +3,7 @@ import { ThemeColor } from "@/context/ThemeContext";
 import MobileSidebar from "./MobileSidebar";
 import { useRouter } from "next/router";
 
-const Header = ({sectionRefs,contactRef }) => {
+const Header = ({ sectionRefs, contactRef }) => {
   const { theme, ToggleFunc } = useContext(ThemeColor);
   const router = useRouter(null);
   const scrollToRef = (ref) => {
@@ -18,21 +18,25 @@ const Header = ({sectionRefs,contactRef }) => {
       }
     >
       {/* Home section */}
-     
-        <div className="flex justify-start items-start gap-6 ">
-         
-          <div className="text-white mt-3  font-semibold sm:text-[14px] text-[12px] flex gap-1 cursor-pointer md:hidden">
-            <MobileSidebar theme={theme} scrollToRef={scrollToRef} sectionRefs={sectionRefs} contactRef={contactRef} />
-          </div>
+
+      <div className="flex justify-start items-start gap-6 ">
+        <div className="text-white mt-3  font-semibold sm:text-[14px] text-[12px] flex gap-1 cursor-pointer md:hidden">
+          <MobileSidebar
+            theme={theme}
+            scrollToRef={scrollToRef}
+            sectionRefs={sectionRefs}
+            contactRef={contactRef}
+          />
         </div>
-    
+      </div>
+
       <div className="md:flex  items-center pl-3 gap-8 hidden text-xl font-semibold mt-8 ">
-         <div
-            onClick={() => router.push("/")}
-            className="relative flex justify-start items-start gap-6 cursor-pointer "
-          >
-            Home
-          </div>
+        <div
+          onClick={() => router.push("/")}
+          className="relative flex justify-start items-start gap-6 cursor-pointer "
+        >
+          Home
+        </div>
         {/* Projects section */}
         <div
           onClick={() => scrollToRef(sectionRefs?.ProjectRef)}
@@ -63,7 +67,9 @@ const Header = ({sectionRefs,contactRef }) => {
           About
         </div>
         <div
-         onClick={() => contactRef?.current?.scrollIntoView({ behavior: 'smooth' })}
+          onClick={() =>
+            contactRef?.current?.scrollIntoView({ behavior: "smooth" })
+          }
           className="relative flex justify-start items-start gap-6 cursor-pointer"
         >
           Contact
@@ -71,13 +77,11 @@ const Header = ({sectionRefs,contactRef }) => {
 
         {/* Resume section */}
         <div
-          onClick={() => router.push("/Anshu-YadavResume.pdf")}
+          onClick={() => router.push("/Mradul_Software_Engineer.pdf")}
           className="relative flex justify-start items-start gap-6 cursor-pointer"
         >
           Resume
         </div>
-
-       
       </div>
       {/*  Dual theme section */}
       <div className="flex  items-center pl-3 gap-4  ">

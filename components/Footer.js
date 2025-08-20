@@ -1,14 +1,10 @@
 import React from "react";
 
 const Footer = ({ contactRef }) => {
-
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer
-   ref={contactRef}
-      className=" bg-gray-700  text-white py-8"
-    >
+    <footer ref={contactRef} className=" bg-gray-700  text-white py-8">
       <div className="container mx-auto px-6">
         <div className="flex flex-col  justify-evenly items-center space-y-4 md:space-y-0">
           {/* Contact Us Section */}
@@ -16,7 +12,7 @@ const Footer = ({ contactRef }) => {
             <h3 className="text-lg font-semibold text-white">Contact Me</h3>
             <div className="flex space-x-4">
               <a
-                href="https://github.com/Anshuy11"
+                href="https://github.com/mraduldixit"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center space-x-2 text-white hover:text-white transition-all duration-200 hover:scale-110"
@@ -32,7 +28,7 @@ const Footer = ({ contactRef }) => {
               </a>
 
               <a
-                href="https://www.linkedin.com/in/anshu-yadav-62444a1a0/"
+                href="https://www.linkedin.com/in/mradul-dixit-profile/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center space-x-2 text-white hover:text-blue-400 transition-all duration-200 hover:scale-110"
@@ -47,7 +43,7 @@ const Footer = ({ contactRef }) => {
                 <span className="text-sm">LinkedIn</span>
               </a>
               <a
-                href="mailto:anshuy115@gmail.com"
+                href="mailto: mraduldixit2002@gmail.com"
                 className="flex items-center space-x-2 text-white hover:text-blue-400 transition-all duration-200 hover:scale-110"
               >
                 <svg
@@ -74,7 +70,7 @@ const Footer = ({ contactRef }) => {
             <div className="flex items-center space-x-2 text-white">
               <span className="text-sm">Made By</span>
 
-              <span className="text-sm">Anshu</span>
+              <span className="text-sm">mradul</span>
             </div>
             <div className="text-xs text-white">
               © {currentYear} All rights reserved

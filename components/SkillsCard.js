@@ -4,10 +4,8 @@ import Badge from "./Badge";
 const SkillsCard = () => {
   const TECH_STACK = [
     "JavaScript",
-    "Java (Basic)",
     "React.JS",
     "Next.js",
-
     "Context API",
     "Redux",
     "SSR",
@@ -17,9 +15,6 @@ const SkillsCard = () => {
     "React Testing Library (RTL)",
     "Jest",
     "Component Architecture",
-    "Node.JS",
-    "Express.js",
-    "MongoDB",
     "Tailwind CSS",
     "REST API",
     "GraphQL",
@@ -27,7 +22,7 @@ const SkillsCard = () => {
     "Session Storage",
     "Lazy Loading",
     "Core Web Vital",
-"Object-Oriented Programming (OOP)",
+    "Object-Oriented Programming (OOP)",
     "Vite",
     "Babel",
     "Git & GitHub",
@@ -35,6 +30,10 @@ const SkillsCard = () => {
     "DSA",
     "Debugging",
     "Postman",
+    "Java (Basic)",
+    "Node.JS (Basic)",
+    "Express.js (Basic)",
+    "MongoDB (Basic)",
   ];
 
   return (

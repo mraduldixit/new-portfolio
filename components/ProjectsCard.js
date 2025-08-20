@@ -114,60 +114,53 @@ const ProjectsCard = () => {
   ];
   const projectsDataPersonal = [
     {
-      projectName: "ShopNow",
+      projectName: "SharkTank",
       image: [
-        { image: "/card-images/shopNow1.png", altTag: "shopNow" },
-        { image: "/card-images/shopNow2.png", altTag: "shopNow" },
-        { image: "/card-images/shopNow3.png", altTag: "shopNow" },
-        { image: "/card-images/shopNow4.png", altTag: "shopNow" },
-        { image: "/card-images/shopNow5.png", altTag: "shopNow" },
+        { image: "/card-images/sharkTank1.jpg", altTag: "SharkTank" },
+        { image: "/card-images/sharkTank2.jpg", altTag: "SharkTank" },
+        { image: "/card-images/sharkTank3.jpg", altTag: "SharkTank" },
+        { image: "/card-images/sharkTank4.jpg", altTag: "SharkTank" },
+        { image: "/card-images/sharkTank5.jpg", altTag: "SharkTank" },
       ],
       description:
-        "ShopNow is a modern frontend-heavy e-commerce application focused on providing users with a fast and seamless shopping experience. Built with Next.js, Tailwind CSS, Redux, and Razorpay integration, the project showcases a smooth and responsive user experience across devices with dual theme with the help of context API . Comprehensive testing is implemented using Jest and React Testing Library (RTL) to ensure component reliability and performance.",
+        "A full-stack investment pitch platform inspired by Shark Tank, built with the MERN stack. Features secure authentication, real-time chat, notifications, and dynamic dashboards for investors and founders.",
       technologiesUsed: [
-        "Next.js",
-        "react",
-        "Javascript",
-        "Nodejs",
-        "MongoDB",
-        "Razorpay",
-        "LocalStorage",
-        "SessionStorage",
-
-        "Tailwind css ",
-        "html/css",
+        "JavaScript",
+        "React",
         "Redux",
+        "Nodejs",
+        "Express",
+        "MongoDB",
+        "Socket.io",
+        "LocalStorage",
+        "HTML",
+        "CSS",
         "Jest",
-        "dReact Testing Library (RTL)",
-
+        "React Testing Library (RTL)",
         "Git & Github",
-        "Context API",
       ],
-      url: "https://github.com/Anshuy11/shopNow",
+      url: "https://shark-tank.vercel.app/",
     },
     {
-      projectName: "CookBuddy",
+      projectName: "Cloud-Gallery",
       image: [
-        { image: "/card-images/cookbuddy1.png", altTag: "cookbuddy" },
-        { image: "/card-images/cookbuddy2.png", altTag: "cookbuddy" },
-        { image: "/card-images/cookbuddy3.png", altTag: "cookbuddy" },
-        { image: "/card-images/cookbuddy4.png", altTag: "cookbuddy" },
+        { image: "/card-images/cg1.jpg", altTag: "Cloud-Gallery" },
+        { image: "/card-images/cg2.jpg", altTag: "Cloud-Gallery" },
+        { image: "/card-images/cg3.jpg", altTag: "Cloud-Gallery" },
+        { image: "/card-images/cg4.jpg", altTag: "Cloud-Gallery" },
       ],
       description:
-        "CookBuddy is a smart meal planning app that recommends personalized, healthy recipes based on user-selected ingredients. It uses Firebase Anonymous Authentication for seamless user tracking without sign-up friction, and leverages the Spoonacular API to fetch ingredient-based recipes along with detailed nutritional information. It also tracks recipe history and supports bookmarking for better meal planning.",
+        "A cloud-based image storage app built with React, featuring secure Firebase authentication and profile photo support. Allows users to upload images into custom folders and access them anytime with seamless cloud storage.",
       technologiesUsed: [
-        "Next.js",
-        "react",
         "Javascript",
+        "React",
         "Firebase",
-        "Anonymous Auth, ",
-        "Lazy Loading",
-        "Tailwind css ",
-        "html/css",
-
+        "Firebase Auth",
+        "HTML",
+        "CSS",
         "Git & Github",
       ],
-      url: "https://github.com/Anshuy11/cook-buddy",
+      url: "https://mradul-cloud-storage.vercel.app/login",
     },
   ];
   return (
@@ -175,60 +168,6 @@ const ProjectsCard = () => {
       <h3 className="text-2xl sm:text-3xl font-bold mb-4">Personal Projects</h3>
       <div className="grid justify items-center grid-flow-row md:grid-cols-2 grid-rows-auto gap-4 md:gap-6 my-4 mb-8">
         {projectsDataPersonal?.map((data, key) => (
-          <>
-            <a
-              href={data.url}
-              target="_blank"
-              key={key}
-              className="border border-gray-400 shadow-md hover:shadow-2xl cursor-pointer overflow-hidden h-full transform transition duration-500 hover:scale-[1.03] rounded-md "
-            >
-              <Slider ref={book} {...settingsWeb}>
-                {data?.image &&
-                  data?.image.map((item, index) => (
-                    <div key={index} className="flex-shrink-0">
-                      <div
-                        className={
-                          "  top-0  rounded  mb-2 relative transform transition duration-500 hover:scale-[1.02] w-full h-48 md:h-64 "
-                        }
-                      >
-                        {item.image && (
-                          <Image
-                            src={item.image}
-                            alt={item.altTag}
-                            fill
-                            className="object-cover rounded"
-                          />
-                        )}
-                      </div>
-                    </div>
-                  ))}
-              </Slider>
-              <div
-                id="arrow"
-                className="py-2 px-6 -mt-6 sm:mt-0   hover:-translate-y-10 transition-all ease-in-out duration-500"
-              >
-                <div className="flex justify-between p-0 m-0 ">
-                  <h3 className="mr-2 underline italic font-semibold pt-2 text-2xl  leading-tight sm:leading-normal">
-                    {data?.projectName}
-                  </h3>
-                </div>
-                <p className="text-xs  font-normal">{data?.description}</p>
-
-                <div className="text-sm flex flex-wrap gap-3 py-2">
-                  {data.technologiesUsed.map((index, key) => (
-                    <Badge key={key} title={index} />
-                  ))}
-                </div>
-              </div>
-            </a>
-          </>
-        ))}
-      </div>
-      <div className="text-2xl sm:text-3xl font-bold mb-4">
-        Professional Projects
-      </div>
-      <div className="grid justify items-center grid-flow-row md:grid-cols-2 grid-rows-auto gap-4 md:gap-6 my-4">
-        {projectsDataProfessional?.map((data, key) => (
           <>
             <a
               href={data.url}
